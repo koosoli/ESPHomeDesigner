@@ -1,10 +1,10 @@
 {
-  "_app-shell-BqjEwuIa.js": {
-    "file": "assets/app-shell-BqjEwuIa.js",
+  "_app-shell-BhZPREHj.js": {
+    "file": "assets/app-shell-BhZPREHj.js",
     "name": "app-shell",
     "imports": [
       "_vendor-D0YQgatZ.js",
-      "_yaml-engine-BgNOmdcX.js"
+      "_yaml-engine-CaOY7KFE.js"
     ],
     "dynamicImports": [
       "features/battery_icon/plugin.js",
@@ -71,19 +71,19 @@
       "assets/logo_header-CUGdaeC6.png"
     ]
   },
-  "_deferred-ui-CMQjd165.js": {
-    "file": "assets/deferred-ui-CMQjd165.js",
+  "_deferred-ui-DNajglP9.js": {
+    "file": "assets/deferred-ui-DNajglP9.js",
     "name": "deferred-ui",
     "isDynamicEntry": true,
     "imports": [
-      "_app-shell-BqjEwuIa.js"
+      "_app-shell-BhZPREHj.js"
     ]
   },
-  "_fillable_shape-D9NzVNIJ.js": {
-    "file": "assets/fillable_shape-D9NzVNIJ.js",
+  "_fillable_shape-Da5f0dq5.js": {
+    "file": "assets/fillable_shape-Da5f0dq5.js",
     "name": "fillable_shape",
     "imports": [
-      "_app-shell-BqjEwuIa.js"
+      "_app-shell-BhZPREHj.js"
     ]
   },
   "_ignorable_rejections-Dp_n9Kdf.js": {
@@ -111,11 +111,11 @@
     "file": "assets/vendor-D0YQgatZ.js",
     "name": "vendor"
   },
-  "_yaml-engine-BgNOmdcX.js": {
-    "file": "assets/yaml-engine-BgNOmdcX.js",
+  "_yaml-engine-CaOY7KFE.js": {
+    "file": "assets/yaml-engine-CaOY7KFE.js",
     "name": "yaml-engine",
     "imports": [
-      "_app-shell-BqjEwuIa.js",
+      "_app-shell-BhZPREHj.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
@@ -128,35 +128,35 @@
     "src": "assets/logo_header.png"
   },
   "features/battery_icon/plugin.js": {
-    "file": "assets/plugin-BK1VBgoW.js",
+    "file": "assets/plugin-DQ2_rjcm.js",
     "name": "plugin",
     "src": "features/battery_icon/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_app-shell-BqjEwuIa.js",
-      "_yaml-engine-BgNOmdcX.js",
+      "_app-shell-BhZPREHj.js",
+      "_yaml-engine-CaOY7KFE.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
   "features/calendar/plugin.js": {
-    "file": "assets/plugin-BYHRyUnb.js",
+    "file": "assets/plugin-BuirboRL.js",
     "name": "plugin",
     "src": "features/calendar/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_app-shell-BqjEwuIa.js",
-      "_yaml-engine-BgNOmdcX.js",
+      "_app-shell-BhZPREHj.js",
+      "_yaml-engine-CaOY7KFE.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
   "features/datetime/plugin.js": {
-    "file": "assets/plugin-qtdnwXbg.js",
+    "file": "assets/plugin-CXCU4IaW.js",
     "name": "plugin",
     "src": "features/datetime/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_app-shell-BqjEwuIa.js",
-      "_yaml-engine-BgNOmdcX.js",
+      "_app-shell-BhZPREHj.js",
+      "_yaml-engine-CaOY7KFE.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
@@ -167,49 +167,49 @@
     "isDynamicEntry": true
   },
   "features/energy_widget/plugin.js": {
-    "file": "assets/plugin-DpsDttSf.js",
+    "file": "assets/plugin-BH9_GXwg.js",
     "name": "plugin",
     "src": "features/energy_widget/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_app-shell-BqjEwuIa.js",
+      "_app-shell-BhZPREHj.js",
       "_vendor-D0YQgatZ.js",
-      "_yaml-engine-BgNOmdcX.js"
+      "_yaml-engine-CaOY7KFE.js"
     ]
   },
   "features/graph/plugin.js": {
-    "file": "assets/plugin-DrkheywP.js",
+    "file": "assets/plugin-BrFJuBOg.js",
     "name": "plugin",
     "src": "features/graph/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_app-shell-BqjEwuIa.js",
-      "_yaml-engine-BgNOmdcX.js",
+      "_app-shell-BhZPREHj.js",
+      "_yaml-engine-CaOY7KFE.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
   "features/icon/plugin.js": {
-    "file": "assets/plugin-Dm102Sex.js",
+    "file": "assets/plugin-BmCkc8cL.js",
     "name": "plugin",
     "src": "features/icon/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_app-shell-BqjEwuIa.js",
+      "_app-shell-BhZPREHj.js",
       "_mdi-icons-CTSt1Fdj.js",
       "_text_utils-DPZlj6Oi.js",
       "_vendor-D0YQgatZ.js",
-      "_yaml-engine-BgNOmdcX.js"
+      "_yaml-engine-CaOY7KFE.js"
     ]
   },
   "features/image/plugin.js": {
-    "file": "assets/plugin-fmbL-i9R.js",
+    "file": "assets/plugin-Cf9uMKO_.js",
     "name": "plugin",
     "src": "features/image/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_app-shell-BqjEwuIa.js",
+      "_app-shell-BhZPREHj.js",
       "_vendor-D0YQgatZ.js",
-      "_yaml-engine-BgNOmdcX.js"
+      "_yaml-engine-CaOY7KFE.js"
     ]
   },
   "features/line/plugin.js": {
@@ -219,35 +219,35 @@
     "isDynamicEntry": true
   },
   "features/lvgl_arc/plugin.js": {
-    "file": "assets/plugin-CP7-6Wro.js",
+    "file": "assets/plugin-bF6p0zo-.js",
     "name": "plugin",
     "src": "features/lvgl_arc/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_app-shell-BqjEwuIa.js",
-      "_yaml-engine-BgNOmdcX.js",
+      "_app-shell-BhZPREHj.js",
+      "_yaml-engine-CaOY7KFE.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
   "features/lvgl_bar/plugin.js": {
-    "file": "assets/plugin-CtbF9MF7.js",
+    "file": "assets/plugin-k1ZXsviB.js",
     "name": "plugin",
     "src": "features/lvgl_bar/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_yaml-engine-BgNOmdcX.js",
-      "_app-shell-BqjEwuIa.js",
+      "_yaml-engine-CaOY7KFE.js",
+      "_app-shell-BhZPREHj.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
   "features/lvgl_button/plugin.js": {
-    "file": "assets/plugin-DfVElNkI.js",
+    "file": "assets/plugin-CXahwyHq.js",
     "name": "plugin",
     "src": "features/lvgl_button/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_yaml-engine-BgNOmdcX.js",
-      "_app-shell-BqjEwuIa.js",
+      "_yaml-engine-CaOY7KFE.js",
+      "_app-shell-BhZPREHj.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
@@ -258,35 +258,35 @@
     "isDynamicEntry": true
   },
   "features/lvgl_chart/plugin.js": {
-    "file": "assets/plugin-CNoYI9Vj.js",
+    "file": "assets/plugin-toORlVus.js",
     "name": "plugin",
     "src": "features/lvgl_chart/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_yaml-engine-BgNOmdcX.js",
-      "_app-shell-BqjEwuIa.js",
+      "_yaml-engine-CaOY7KFE.js",
+      "_app-shell-BhZPREHj.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
   "features/lvgl_checkbox/plugin.js": {
-    "file": "assets/plugin-CQx160Ak.js",
+    "file": "assets/plugin-DfjCqnz8.js",
     "name": "plugin",
     "src": "features/lvgl_checkbox/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_yaml-engine-BgNOmdcX.js",
-      "_app-shell-BqjEwuIa.js",
+      "_yaml-engine-CaOY7KFE.js",
+      "_app-shell-BhZPREHj.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
   "features/lvgl_dropdown/plugin.js": {
-    "file": "assets/plugin-C8T0ifIp.js",
+    "file": "assets/plugin-spAhdGWl.js",
     "name": "plugin",
     "src": "features/lvgl_dropdown/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_yaml-engine-BgNOmdcX.js",
-      "_app-shell-BqjEwuIa.js",
+      "_yaml-engine-CaOY7KFE.js",
+      "_app-shell-BhZPREHj.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
@@ -303,24 +303,24 @@
     "isDynamicEntry": true
   },
   "features/lvgl_label/plugin.js": {
-    "file": "assets/plugin-BIinRAmN.js",
+    "file": "assets/plugin-CtRHtEgv.js",
     "name": "plugin",
     "src": "features/lvgl_label/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_app-shell-BqjEwuIa.js",
-      "_yaml-engine-BgNOmdcX.js",
+      "_app-shell-BhZPREHj.js",
+      "_yaml-engine-CaOY7KFE.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
   "features/lvgl_led/plugin.js": {
-    "file": "assets/plugin-sjssM1pa.js",
+    "file": "assets/plugin-DkXRmezX.js",
     "name": "plugin",
     "src": "features/lvgl_led/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_yaml-engine-BgNOmdcX.js",
-      "_app-shell-BqjEwuIa.js",
+      "_yaml-engine-CaOY7KFE.js",
+      "_app-shell-BhZPREHj.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
@@ -331,13 +331,13 @@
     "isDynamicEntry": true
   },
   "features/lvgl_meter/plugin.js": {
-    "file": "assets/plugin-C3Srsgdv.js",
+    "file": "assets/plugin-CL3beRnE.js",
     "name": "plugin",
     "src": "features/lvgl_meter/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_yaml-engine-BgNOmdcX.js",
-      "_app-shell-BqjEwuIa.js",
+      "_yaml-engine-CaOY7KFE.js",
+      "_app-shell-BhZPREHj.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
@@ -348,46 +348,46 @@
     "isDynamicEntry": true
   },
   "features/lvgl_qrcode/plugin.js": {
-    "file": "assets/plugin-zOihO_RY.js",
+    "file": "assets/plugin-BsknAVZh.js",
     "name": "plugin",
     "src": "features/lvgl_qrcode/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_yaml-engine-BgNOmdcX.js",
-      "_app-shell-BqjEwuIa.js",
+      "_yaml-engine-CaOY7KFE.js",
+      "_app-shell-BhZPREHj.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
   "features/lvgl_roller/plugin.js": {
-    "file": "assets/plugin-BZv50ykY.js",
+    "file": "assets/plugin-pHyAA3BO.js",
     "name": "plugin",
     "src": "features/lvgl_roller/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_yaml-engine-BgNOmdcX.js",
-      "_app-shell-BqjEwuIa.js",
+      "_yaml-engine-CaOY7KFE.js",
+      "_app-shell-BhZPREHj.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
   "features/lvgl_slider/plugin.js": {
-    "file": "assets/plugin-HmjLO5Sv.js",
+    "file": "assets/plugin-BbbGEG17.js",
     "name": "plugin",
     "src": "features/lvgl_slider/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_yaml-engine-BgNOmdcX.js",
-      "_app-shell-BqjEwuIa.js",
+      "_yaml-engine-CaOY7KFE.js",
+      "_app-shell-BhZPREHj.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
   "features/lvgl_spinbox/plugin.js": {
-    "file": "assets/plugin-CQKtebQs.js",
+    "file": "assets/plugin-C6wgyMuJ.js",
     "name": "plugin",
     "src": "features/lvgl_spinbox/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_yaml-engine-BgNOmdcX.js",
-      "_app-shell-BqjEwuIa.js",
+      "_yaml-engine-CaOY7KFE.js",
+      "_app-shell-BhZPREHj.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
@@ -398,13 +398,13 @@
     "isDynamicEntry": true
   },
   "features/lvgl_switch/plugin.js": {
-    "file": "assets/plugin-B7u27_0l.js",
+    "file": "assets/plugin-BRtP7fB2.js",
     "name": "plugin",
     "src": "features/lvgl_switch/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_yaml-engine-BgNOmdcX.js",
-      "_app-shell-BqjEwuIa.js",
+      "_yaml-engine-CaOY7KFE.js",
+      "_app-shell-BhZPREHj.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
@@ -427,13 +427,13 @@
     "isDynamicEntry": true
   },
   "features/moon_phase/plugin.js": {
-    "file": "assets/plugin-_cxP08Gq.js",
+    "file": "assets/plugin-DZH5gdAT.js",
     "name": "plugin",
     "src": "features/moon_phase/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_app-shell-BqjEwuIa.js",
-      "_yaml-engine-BgNOmdcX.js",
+      "_app-shell-BhZPREHj.js",
+      "_yaml-engine-CaOY7KFE.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
@@ -480,229 +480,229 @@
     "isDynamicEntry": true
   },
   "features/ondevice_humidity/plugin.js": {
-    "file": "assets/plugin-CUtH8qLD.js",
+    "file": "assets/plugin-CNG-jKwX.js",
     "name": "plugin",
     "src": "features/ondevice_humidity/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_yaml-engine-BgNOmdcX.js",
-      "_app-shell-BqjEwuIa.js",
+      "_yaml-engine-CaOY7KFE.js",
+      "_app-shell-BhZPREHj.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
   "features/ondevice_temperature/plugin.js": {
-    "file": "assets/plugin-DqBtcSQH.js",
+    "file": "assets/plugin-BpzWOWmP.js",
     "name": "plugin",
     "src": "features/ondevice_temperature/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_yaml-engine-BgNOmdcX.js",
-      "_app-shell-BqjEwuIa.js",
+      "_yaml-engine-CaOY7KFE.js",
+      "_app-shell-BhZPREHj.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
   "features/online_image/plugin.js": {
-    "file": "assets/plugin-uY3U0Lhe.js",
+    "file": "assets/plugin-PxFskH5G.js",
     "name": "plugin",
     "src": "features/online_image/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_app-shell-BqjEwuIa.js",
+      "_app-shell-BhZPREHj.js",
       "_vendor-D0YQgatZ.js",
-      "_yaml-engine-BgNOmdcX.js"
+      "_yaml-engine-CaOY7KFE.js"
     ]
   },
   "features/progress_bar/plugin.js": {
-    "file": "assets/plugin-D4cpdruK.js",
+    "file": "assets/plugin-BHoiD2SV.js",
     "name": "plugin",
     "src": "features/progress_bar/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_yaml-engine-BgNOmdcX.js",
+      "_yaml-engine-CaOY7KFE.js",
       "_template_converter-xh6TZI7e.js",
-      "_app-shell-BqjEwuIa.js",
+      "_app-shell-BhZPREHj.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
   "features/qr_code/plugin.js": {
-    "file": "assets/plugin-CxklHTGf.js",
+    "file": "assets/plugin-Xqn75-9t.js",
     "name": "plugin",
     "src": "features/qr_code/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_app-shell-BqjEwuIa.js",
+      "_app-shell-BhZPREHj.js",
       "_vendor-D0YQgatZ.js",
-      "_yaml-engine-BgNOmdcX.js"
+      "_yaml-engine-CaOY7KFE.js"
     ]
   },
   "features/quote_rss/plugin.js": {
-    "file": "assets/plugin-DQN7-lhM.js",
+    "file": "assets/plugin-DNkmyCX5.js",
     "name": "plugin",
     "src": "features/quote_rss/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_yaml-engine-BgNOmdcX.js",
-      "_app-shell-BqjEwuIa.js",
+      "_yaml-engine-CaOY7KFE.js",
+      "_app-shell-BhZPREHj.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
   "features/rounded_rect/plugin.js": {
-    "file": "assets/plugin-Bo7G1Ksq.js",
+    "file": "assets/plugin-DIPkM4VZ.js",
     "name": "plugin",
     "src": "features/rounded_rect/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_fillable_shape-D9NzVNIJ.js",
-      "_app-shell-BqjEwuIa.js",
+      "_fillable_shape-Da5f0dq5.js",
+      "_app-shell-BhZPREHj.js",
       "_vendor-D0YQgatZ.js",
-      "_yaml-engine-BgNOmdcX.js"
+      "_yaml-engine-CaOY7KFE.js"
     ]
   },
   "features/sensor_text/plugin.js": {
-    "file": "assets/plugin-B30q516K.js",
+    "file": "assets/plugin-D-JpCajy.js",
     "name": "plugin",
     "src": "features/sensor_text/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_app-shell-BqjEwuIa.js",
+      "_app-shell-BhZPREHj.js",
       "_text_utils-DPZlj6Oi.js",
       "_template_converter-xh6TZI7e.js",
-      "_yaml-engine-BgNOmdcX.js",
+      "_yaml-engine-CaOY7KFE.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
   "features/shape_circle/plugin.js": {
-    "file": "assets/plugin-BBe3mNo7.js",
+    "file": "assets/plugin-BtSOMray.js",
     "name": "plugin",
     "src": "features/shape_circle/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_fillable_shape-D9NzVNIJ.js",
-      "_app-shell-BqjEwuIa.js",
+      "_fillable_shape-Da5f0dq5.js",
+      "_app-shell-BhZPREHj.js",
       "_vendor-D0YQgatZ.js",
-      "_yaml-engine-BgNOmdcX.js"
+      "_yaml-engine-CaOY7KFE.js"
     ]
   },
   "features/shape_rect/plugin.js": {
-    "file": "assets/plugin-BikuBerf.js",
+    "file": "assets/plugin-CFH-2v5R.js",
     "name": "plugin",
     "src": "features/shape_rect/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_fillable_shape-D9NzVNIJ.js",
-      "_app-shell-BqjEwuIa.js",
+      "_fillable_shape-Da5f0dq5.js",
+      "_app-shell-BhZPREHj.js",
       "_vendor-D0YQgatZ.js",
-      "_yaml-engine-BgNOmdcX.js"
+      "_yaml-engine-CaOY7KFE.js"
     ]
   },
   "features/sun_times/plugin.js": {
-    "file": "assets/plugin-CxgPXSIV.js",
+    "file": "assets/plugin-C8h4N0t7.js",
     "name": "plugin",
     "src": "features/sun_times/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_app-shell-BqjEwuIa.js",
-      "_yaml-engine-BgNOmdcX.js",
+      "_app-shell-BhZPREHj.js",
+      "_yaml-engine-CaOY7KFE.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
   "features/template_nav_bar/plugin.js": {
-    "file": "assets/plugin-DuHuafK9.js",
+    "file": "assets/plugin-BWcoLc_m.js",
     "name": "plugin",
     "src": "features/template_nav_bar/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_yaml-engine-BgNOmdcX.js",
-      "_app-shell-BqjEwuIa.js",
+      "_yaml-engine-CaOY7KFE.js",
+      "_app-shell-BhZPREHj.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
   "features/template_sensor_bar/plugin.js": {
-    "file": "assets/plugin-B51BEKmF.js",
+    "file": "assets/plugin-DSEbwTRM.js",
     "name": "plugin",
     "src": "features/template_sensor_bar/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_app-shell-BqjEwuIa.js",
-      "_yaml-engine-BgNOmdcX.js",
+      "_app-shell-BhZPREHj.js",
+      "_yaml-engine-CaOY7KFE.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
   "features/text/plugin.js": {
-    "file": "assets/plugin-C_n0cVbX.js",
+    "file": "assets/plugin-BS8aibDW.js",
     "name": "plugin",
     "src": "features/text/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_app-shell-BqjEwuIa.js",
+      "_app-shell-BhZPREHj.js",
       "_text_utils-DPZlj6Oi.js",
-      "_yaml-engine-BgNOmdcX.js",
+      "_yaml-engine-CaOY7KFE.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
   "features/touch_area/plugin.js": {
-    "file": "assets/plugin-CxF9gEOb.js",
+    "file": "assets/plugin-BQpiu7IW.js",
     "name": "plugin",
     "src": "features/touch_area/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_yaml-engine-BgNOmdcX.js",
+      "_yaml-engine-CaOY7KFE.js",
       "_mdi-icons-CTSt1Fdj.js",
-      "_app-shell-BqjEwuIa.js",
+      "_app-shell-BhZPREHj.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
   "features/weather_forecast/plugin.js": {
-    "file": "assets/plugin-BqTxjBxR.js",
+    "file": "assets/plugin-DZuK_ddc.js",
     "name": "plugin",
     "src": "features/weather_forecast/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_app-shell-BqjEwuIa.js",
+      "_app-shell-BhZPREHj.js",
       "_shared-CG-Iex5A.js",
       "_vendor-D0YQgatZ.js",
-      "_yaml-engine-BgNOmdcX.js"
+      "_yaml-engine-CaOY7KFE.js"
     ]
   },
   "features/weather_icon/plugin.js": {
-    "file": "assets/plugin-pgAOU6B8.js",
+    "file": "assets/plugin-DIt_O4Xc.js",
     "name": "plugin",
     "src": "features/weather_icon/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_yaml-engine-BgNOmdcX.js",
-      "_app-shell-BqjEwuIa.js",
+      "_yaml-engine-CaOY7KFE.js",
+      "_app-shell-BhZPREHj.js",
       "_shared-CG-Iex5A.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
   "features/wifi_signal/plugin.js": {
-    "file": "assets/plugin-CXA4oIiS.js",
+    "file": "assets/plugin-LhjEVcek.js",
     "name": "plugin",
     "src": "features/wifi_signal/plugin.js",
     "isDynamicEntry": true,
     "imports": [
-      "_yaml-engine-BgNOmdcX.js",
-      "_app-shell-BqjEwuIa.js",
+      "_yaml-engine-CaOY7KFE.js",
+      "_app-shell-BhZPREHj.js",
       "_vendor-D0YQgatZ.js"
     ]
   },
   "index.html": {
-    "file": "assets/main-D0oEjrDF.js",
+    "file": "assets/main-XYJQcMDE.js",
     "name": "main",
     "src": "index.html",
     "isEntry": true,
     "imports": [
-      "_app-shell-BqjEwuIa.js",
+      "_app-shell-BhZPREHj.js",
       "_ignorable_rejections-Dp_n9Kdf.js",
-      "_yaml-engine-BgNOmdcX.js",
+      "_yaml-engine-CaOY7KFE.js",
       "_vendor-D0YQgatZ.js"
     ],
     "dynamicImports": [
-      "_deferred-ui-CMQjd165.js",
-      "_deferred-ui-CMQjd165.js",
-      "_deferred-ui-CMQjd165.js",
-      "_deferred-ui-CMQjd165.js"
+      "_deferred-ui-DNajglP9.js",
+      "_deferred-ui-DNajglP9.js",
+      "_deferred-ui-DNajglP9.js",
+      "_deferred-ui-DNajglP9.js"
     ],
     "css": [
       "assets/main-CAg8ks0n.css"

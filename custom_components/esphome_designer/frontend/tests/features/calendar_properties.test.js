@@ -277,10 +277,11 @@ describe('calendar properties', () => {
         expect(prefixSelect?.value).toBe('day');
         expect(prefixSelect?.options).toEqual([
             { value: 'day', label: 'Day of Month (15)' },
-            { value: 'weekday', label: 'Weekday (Mon)' }
+            { value: 'weekday', label: 'Weekday (Mon)' },
+            { value: 'both', label: 'Weekday + Day (Mon 15)' }
         ]);
         expect(mockAppState.updateWidget).toHaveBeenCalledWith('calendar_prefix', {
-            props: expect.objectContaining({ event_day_format: 'weekday' })
+            props: expect.objectContaining({ event_day_format: 'both' })
         });
     });
 });

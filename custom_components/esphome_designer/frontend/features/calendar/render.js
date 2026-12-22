@@ -40,7 +40,11 @@ const CALENDAR_LOCALES = {
 };
 
 const getCalendarLocale = (locale) => CALENDAR_LOCALES[String(locale || "en").toLowerCase()] || CALENDAR_LOCALES.en;
-
+const EN_SHORT = ["mo", "tu", "we", "th", "fr", "sa", "su"];
+const localizeDayName = (name, locale) => {
+    const i = EN_SHORT.indexOf(String(name || "").slice(0, 2).toLowerCase());
+    return i >= 0 ? locale.weekdaysShort[i] : name;
+};
 /**
  * @param {HTMLElement} el
  * @param {Widget} widget
@@ -235,13 +239,16 @@ export const drawCalendarPreview = (el, widget, props, { getColorStyle }) => {
                 const shouldDrawDay = !groupEventsByDay || dayNum !== lastDrawnDay;
                 const dayValue = eventDayFormat === "weekday"
                     ? (dayEntry.day_name || String(dayNum))
-                    : String(dayNum);
+                    : eventDayFormat === "both"
+                        ? (localizeDayName(dayEntry.day_name, locale) ? `${localizeDayName(dayEntry.day_name, locale)} ${dayNum}` : String(dayNum))
+                        : String(dayNum);
                 const dayLabel = shouldDrawDay ? dayValue : "";
                 if (shouldDrawDay) {
                     lastDrawnDay = dayNum;
                 }
 
-                const prefixWidth = eventDayFormat === "weekday" ? "36px" : "25px";
+                const prefixWidth = eventDayFormat === "both" ? "62px"
+                    : eventDayFormat === "weekday" ? "36px" : "25px";
                 const row = document.createElement("div");
                 row.style.marginBottom = "4px";
                 row.style.display = "flex";
@@ -266,11 +273,16 @@ export const drawCalendarPreview = (el, widget, props, { getColorStyle }) => {
     } else {
         const eventDayFormat = props.event_day_format || "day";
         const eventDayWeight = props.font_weight_event_day !== undefined ? props.font_weight_event_day : 700;
-        const fallbackDays = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+        const wd = (d) => locale.weekdaysShort[(d.getDay() + 6) % 7];
         const nextDate = new Date(now);
         nextDate.setDate(now.getDate() + 2);
-        const d1 = eventDayFormat === "weekday" ? fallbackDays[now.getDay()] : date;
-        const d2 = eventDayFormat === "weekday" ? fallbackDays[nextDate.getDay()] : Math.min(date + 2, daysInMonth);
+        const d1 = eventDayFormat === "weekday" ? wd(now)
+            : eventDayFormat === "both" ? `${wd(now)} ${date}`
+                : date;
+        const d2Num = Math.min(date + 2, daysInMonth);
+        const d2 = eventDayFormat === "weekday" ? wd(nextDate)
+            : eventDayFormat === "both" ? `${wd(nextDate)} ${d2Num}`
+                : d2Num;
         events.innerHTML = `
             <div style="margin-bottom:4px;"><b style="font-weight:${eventDayWeight};">${d1}</b> Meeting with Team</div>
             <div><b style="font-weight:${eventDayWeight};">${d2}</b> Dentist Appointment</div>

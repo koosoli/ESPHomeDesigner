@@ -240,7 +240,7 @@ describe('calendar exports', () => {
         });
 
         const output = lines.join('\n');
-        expect(output).toContain('const bool use_weekday = true;');
+        expect(output).toContain('const int day_mode = 1;');
         expect(output).toContain('dayEntry["day_name"]');
         expect(output).toContain('it.printf(x + 10, eventY, id(font_ref), Color(theme_auto), TextAlign::TOP_LEFT, "%s", day_name);');
     });

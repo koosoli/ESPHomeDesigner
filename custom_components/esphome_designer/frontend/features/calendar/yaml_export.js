@@ -272,7 +272,7 @@ text_sensor:
                           y_cursor = calendar_y_pos + 10; // Reset if grid hidden
                       }
                       bool group_events_by_day = ${props.group_events_by_day === true};
-                      const bool use_weekday = ${eventDayFormat === 'weekday'};
+                      const int day_mode = ${eventDayFormat === 'both' ? 2 : eventDayFormat === 'weekday' ? 1 : 0};
                       int last_drawn_day = -1;
                       
                       int max_y = ${y} + ${h} - 5;
@@ -292,19 +292,18 @@ text_sensor:
                               const char* start = event["start"] | "";
     
                               if (!group_events_by_day || currentDayNum != last_drawn_day) {
-                                  if (use_weekday) {
-                                      const char* day_name = dayEntry["day_name"] | "";
-                                      if (day_name && day_name[0] != '\\0') {
-                                          it.printf(${x} + 20, y_cursor, id(font_event_day), color_content, TextAlign::TOP_LEFT, "%s", day_name);
-                                      } else {
-                                          it.printf(${x} + 20, y_cursor, id(font_event_day), color_content, TextAlign::TOP_LEFT, "%d", currentDayNum);
-                                      }
-                                  } else {
-                                      it.printf(${x} + 20, y_cursor, id(font_event_day), color_content, TextAlign::TOP_LEFT, "%d", currentDayNum);
-                                  }
+                                  const char* day_name = dayEntry["day_name"] | "";
+                                    bool has_name = (day_name != nullptr && day_name[0] != '\\0');
+                                    if (day_mode == 2 && has_name) {
+                                        it.printf(${x} + 20, y_cursor, id(font_event_day), color_content, TextAlign::TOP_LEFT, "%s %d", day_name, currentDayNum);
+                                    } else if (day_mode == 1 && has_name) {
+                                        it.printf(${x} + 20, y_cursor, id(font_event_day), color_content, TextAlign::TOP_LEFT, "%s", day_name);
+                                    } else {
+                                        it.printf(${x} + 20, y_cursor, id(font_event_day), color_content, TextAlign::TOP_LEFT, "%d", currentDayNum);
+                                    }
                                   last_drawn_day = currentDayNum;
                               }
-                              it.printf(${x} + 60, y_cursor + 4, id(font_event), color_content, TextAlign::TOP_LEFT, "%.${eventSummaryCharLimit}s", summary);
+                              it.printf(${x} +  ${eventDayFormat === 'both' ? 105 : 60}, y_cursor + 4, id(font_event), color_content, TextAlign::TOP_LEFT, "%.${eventSummaryCharLimit}s", summary);
     
                               if (is_all_day) {
                                   it.printf(${x} + ${w} - 20, y_cursor + 4, id(font_event), color_content, TextAlign::TOP_RIGHT, "All Day");
