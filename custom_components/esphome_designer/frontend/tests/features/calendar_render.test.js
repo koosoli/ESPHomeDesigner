@@ -271,11 +271,11 @@ describe('calendar render', () => {
         const rows = Array.from(eventsPanel.children);
 
         expect(rows).toHaveLength(3);
-        // First row has Tue
-        expect(rows[0]?.textContent).toContain('Tue');
+        // First row has the localized short weekday
+        expect(rows[0]?.textContent).toContain('Tu');
         expect(rows[0]?.textContent).toContain('Meeting');
         // Second row is grouped same day, so no prefix
-        expect(rows[1]?.textContent).not.toContain('Tue');
+        expect(rows[1]?.textContent).not.toContain('Tu');
         expect(rows[1]?.textContent).toContain('Call');
         // Third row has no day_name, falls back to day 18
         expect(rows[2]?.textContent).toContain('18');
@@ -295,7 +295,7 @@ describe('calendar render', () => {
 
         expect(el.innerHTML).toContain('Meeting with Team');
         expect(el.innerHTML).toContain('Dentist Appointment');
-        // System time is 2026-03-17 (Tuesday) -> Tue
-        expect(el.innerHTML).toContain('Tue');
+        // System time is 2026-03-17 (Tuesday) -> localized short form
+        expect(el.innerHTML).toContain('Tu');
     });
 });

@@ -132,7 +132,7 @@ describe('calendar yaml export', () => {
             }
         });
 
-        expect(result.lambda).toContain('const bool use_weekday = true;');
+        expect(result.lambda).toContain('const int day_mode = 1;');
         expect(result.lambda).toContain('dayEntry["day_name"]');
         expect(result.lambda).toContain('it.printf(0 + 20, y_cursor, id(font_event_day), color_content, TextAlign::TOP_LEFT, "%s", day_name);');
     });
