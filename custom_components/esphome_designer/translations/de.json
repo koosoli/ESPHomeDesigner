@@ -1,0 +1,27 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ESPHome Designer einrichten",
+        "description": "Legt den Integrationseintrag für ESPHome Designer an.",
+        "data": {
+          "name": "Name"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Es ist nur eine Instanz von ESPHome Designer möglich."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Optionen für ESPHome Designer",
+        "description": "{info_text}",
+        "data": {
+          "show_in_sidebar": "In der Seitenleiste anzeigen"
+        }
+      }
+    }
+  }
+}
